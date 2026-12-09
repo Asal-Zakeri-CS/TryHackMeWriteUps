@@ -1,2 +1,8 @@
-# TryHackMeWriteups
-my TryHackMe room writeups
+# TryHackMe Writeups
+
+Notes and writeups from the TryHackMe rooms I complete.
+Only tested on systems I have permission to test.
+
+## Rooms
+
+- [01 - Offensive Security: Hack the Fake Bank](01-offensive-security.md)
