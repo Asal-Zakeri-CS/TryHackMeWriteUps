@@ -17,7 +17,7 @@ The tool then lists the addresses it found, together with HTTP status codes:
 
 - `200`: the page was found successfully.
 - `403`: access denied. The page exists, but we are not allowed to open it.
-- ![dirb output](screenshots/THMrooms.png)
+- ![dirb output](screenshots/room1.png)
 
 Finally, we can open the pages with code `200` in a browser to see what is inside.
 
